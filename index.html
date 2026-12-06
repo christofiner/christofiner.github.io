@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91拨罗卜｜萝卜净菜与鲜切配送品牌</title>
+<meta name="description" content="91拨罗卜是专注萝卜净菜、鲜切与产地直供的品牌，提供白萝卜、青萝卜、樱桃萝卜等多品类分级筛选与冷链配送服务。">
+<meta name="keywords" content="91拨罗卜,萝卜净菜,鲜切萝卜,萝卜配送,产地直供萝卜">
+<link rel="canonical" href="https://www.91boluobo.example.com/">
+<style>
+:root{
+  --brand:#2f7d4f;
+  --brand-dark:#1f5c39;
+  --brand-light:#e6f4ea;
+  --accent:#e07a2f;
+  --accent-light:#fdf0e4;
+  --ink:#22302a;
+  --ink-soft:#4e5f57;
+  --line:#d7e3db;
+  --bg:#f6faf7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(31,92,57,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;letter-spacing:2px;color:var(--ink-soft)}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .75rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+.main-nav ul{display:flex;list-style:none;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;white-space:nowrap;transition:background .2s,transform .2s;
+}
+.nav-cta:hover{background:var(--brand-dark);color:#fff;transform:translateY(-1px)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(47,125,79,.13),transparent 46%),
+    radial-gradient(circle at 88% 8%,rgba(224,122,47,.13),transparent 42%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--brand-light);
+  color:var(--brand-dark);font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.85rem,4.4vw,3.1rem);line-height:1.28;letter-spacing:.5px;color:var(--brand-dark);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{margin-top:1rem;color:var(--ink-soft);max-width:34em;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,125,79,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{aspect-ratio:4/3.2;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.6rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:var(--shadow);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.4rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.95rem 1rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand-dark);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:46em;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.section-head h2{font-size:clamp(1.4rem,2.7vw,2rem);color:var(--brand-dark);line-height:1.35}
+.section-head h2 span{color:var(--accent)}
+.section-head p{margin-top:.7rem;color:var(--ink-soft)}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:2px;color:var(--accent);margin-bottom:.5rem}
+
+/* ---------- 品种筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.87rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.variety-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.variety-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.variety-card:hover,.variety-card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.variety-card img{aspect-ratio:16/10;object-fit:cover}
+.vc-body{padding:1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.vc-body h3{font-size:1.06rem;color:var(--brand-dark)}
+.vc-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.vc-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--accent);font-weight:700}
+.filter-empty{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);text-align:center;background:#fff}
+
+/* ---------- 工艺 ---------- */
+.process{background:linear-gradient(180deg,#fff,var(--brand-light))}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.15rem;position:relative}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:800;color:var(--brand-light);position:absolute;top:.6rem;right:.9rem;
+}
+.step h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.4rem}
+.step p{font-size:.88rem;color:var(--ink-soft)}
+
+/* ---------- 数据/资讯 ---------- */
+.news-wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:1.4rem;align-items:start}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.news-main img{aspect-ratio:16/8;object-fit:cover}
+.news-main .nm-body{padding:1.2rem 1.35rem 1.5rem}
+.news-main h3{font-size:1.2rem;color:var(--brand-dark);margin-bottom:.55rem}
+.news-main p{font-size:.92rem;color:var(--ink-soft)}
+.news-list{display:flex;flex-direction:column;gap:.8rem;list-style:none}
+.news-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-list li:hover{border-color:var(--brand);transform:translateX(3px)}
+.news-list time{font-size:.76rem;color:var(--accent);font-weight:700}
+.news-list a{display:block;font-size:.93rem;color:var(--ink);margin-top:.2rem}
+.news-list a:hover{color:var(--brand-dark)}
+
+/* ---------- 评价 ---------- */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  display:flex;flex-direction:column;gap:.7rem;
+}
+.review p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.reviewer{display:flex;align-items:center;gap:.65rem}
+.avatar{
+  width:38px;height:38px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.reviewer strong{font-size:.88rem;display:block;color:var(--ink)}
+.reviewer span{font-size:.76rem;color:var(--ink-soft)}
+.like-row{display:flex;gap:.5rem;align-items:center}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;display:flex;gap:.35rem;align-items:center;
+  transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:700}
+.star{color:var(--accent);font-size:.85rem;letter-spacing:2px}
+
+/* ---------- FAQ ---------- */
+.faq{background:linear-gradient(180deg,var(--brand-light),#f6faf7)}
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  padding:1rem 3rem 1rem 1.15rem;cursor:pointer;color:var(--brand-dark);position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.25rem;color:var(--accent);transition:transform .2s;
+}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);padding-bottom:1.1rem}
+
+/* ---------- CTA ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  border-radius:22px;padding:clamp(1.8rem,4vw,3rem);color:#fff;
+  display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center;
+  box-shadow:0 14px 34px rgba(31,92,57,.24);
+}
+.cta-band h2{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.4}
+.cta-band p{opacity:.88;margin-top:.6rem;font-size:.94rem}
+.cta-tools{display:flex;flex-direction:column;gap:.7rem}
+.copy-btn,.share-btn{
+  border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.1);color:#fff;
+  padding:.65rem 1rem;border-radius:10px;font:inherit;font-size:.9rem;cursor:pointer;
+  transition:background .2s;text-align:left;
+}
+.copy-btn:hover,.share-btn:hover{background:rgba(255,255,255,.22)}
+.copy-btn.done{background:#fff;color:var(--brand-dark);font-weight:700}
+.share-btn.done{background:rgba(255,255,255,.9);color:var(--brand-dark);font-weight:700}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1c2b24;color:#c9d8cf;padding:clamp(2rem,4vw,3rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li,.site-footer a{font-size:.88rem;color:#b6c8bd}
+.site-footer ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;font-size:.8rem;color:#93a89b;text-align:center}
+
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:1.6rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .variety-grid{grid-template-columns:repeat(2,1fr)}
+  .process-grid{grid-template-columns:repeat(2,1fr)}
+  .news-wrap{grid-template-columns:1fr}
+  .reviews{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  .main-nav a{padding:.6rem .7rem}
+  .nav-cta{display:none}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .variety-grid,.reviews{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .process-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"91拨罗卜",
+  "url":"https://www.91boluobo.example.com/",
+  "description":"91拨罗卜专注萝卜净菜、鲜切与产地直供，提供白萝卜、青萝卜、樱桃萝卜等多品类分级筛选与冷链配送。",
+  "slogan":"拨开泥土，鲜到餐桌",
+  "areaServed":"全国主要城市",
+  "sameAs":["https://www.91boluobo.example.com/about"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="91拨罗卜 首页">
+      <span class="logo-mark">91</span>
+      <span>91拨罗卜<small>拨罗卜 · 鲜净菜</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#varieties">萝卜品种</a></li>
+        <li><a href="#process">净菜工艺</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#reviews">用户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="#contact">预约试配</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">产地直供 · 分级筛选 · 冷链到店</span>
+          <h1 id="hero-title">91拨罗卜,让每一根<em>萝卜</em>都被认真对待</h1>
+          <p class="hero-lead">
+            91拨罗卜是一家专注萝卜品类的净菜与鲜切服务品牌。我们从土壤开始记录每一批白萝卜、青萝卜与樱桃萝卜的生长履历,
+            在产地完成拨洗、分级、切配与预冷,再以全程冷链送到食堂、餐饮门店与家庭餐桌。拨罗卜不追求花哨的名字,
+            只把一根萝卜从田里到锅里该做的事,做扎实。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#varieties">查看在售品种</a>
+            <a class="btn btn-ghost" href="#process">了解净菜工艺</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1582515073490-39981397c445?auto=format&fit=crop&w=900&q=70"
+               alt="91拨罗卜产地刚采收的白萝卜整齐码放在木筐中" loading="eager" width="900" height="720">
+          <figcaption class="hero-badge">当日采收 · 48 小时鲜达</figcaption>
+        </figure>
+      </div>
+      <div class="hero-stats" role="list" aria-label="品牌关键数据">
+        <div class="stat" role="listitem"><strong>12 个</strong><span>合作种植基地</span></div>
+        <div class="stat" role="listitem"><strong>48 h</strong><span>产地到门店时效</span></div>
+        <div class="stat" role="listitem"><strong>6 级</strong><span>萝卜分级标准</span></div>
+        <div class="stat" role="listitem"><strong>2100+</strong><span>长期合作门店</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品种筛选 -->
+  <section id="varieties" aria-labelledby="varieties-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">品种与规格</span>
+        <h2 id="varieties-title">按用途选萝卜,<span>别让好料用错地方</span></h2>
+        <p>同样叫萝卜,炖汤、凉拌、腌渍、涮锅对水分、纤维和甜度的要求完全不同。91拨罗卜按口感与规格把货源拆开,
+          你可以在下方筛选适合自己场景的品种,每一款都标注了推荐做法与装箱规格。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按品种类型筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="白萝卜" aria-pressed="false">白萝卜</button>
+        <button class="chip" data-filter="青萝卜" aria-pressed="false">青萝卜</button>
+        <button class="chip" data-filter="樱桃萝卜" aria-pressed="false">樱桃萝卜</button>
+        <button class="chip" data-filter="胡萝卜" aria-pressed="false">胡萝卜</button>
+      </div>
+      <div class="variety-grid" id="varietyGrid">
+        <article class="variety-card" data-type="白萝卜">
+          <img src="https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?auto=format&fit=crop&w=640&q=70"
+               alt="91拨罗卜精选的白萝卜,表皮洁白、体型匀称" loading="lazy" width="640" height="400">
+          <div class="vc-body">
+            <h3>霜降白萝卜</h3>
+            <p>沙壤土种植,低温后糖分上得来,水分足、纤维细。适合炖牛腩、煲老鸭汤,久煮不散。</p>
+            <div class="vc-meta"><span>规格 700–900g/根</span><span>整箱 20kg</span></div>
+          </div>
+        </article>
+        <article class="variety-card" data-type="青萝卜">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=640&q=70"
+               alt="青萝卜切面呈翠绿色,质地紧实,适合凉拌与腌渍" loading="lazy" width="640" height="400">
+          <div class="vc-body">
+            <h3>脆口青萝卜</h3>
+            <p>皮薄肉绿,入口先脆后回甘。切丝凉拌、做泡菜、配烤肉都合适,是门店凉菜档的稳定选择。</p>
+            <div class="vc-meta"><span>规格 400–600g/根</span><span>整箱 15kg</span></div>
+          </div>
+        </article>
+        <article class="variety-card" data-type="樱桃萝卜">
+          <img src="https://images.unsplash.com/photo-1557844352-761f2565b576?auto=format&fit=crop&w=640&q=70"
+               alt="樱桃萝卜带缨采收,小巧圆润,常用于沙拉与摆盘" loading="lazy" width="640" height="400">
+          <div class="vc-body">
+            <h3>樱桃小萝卜</h3>
+            <p>直径 2.5–3.5cm,颜色饱满、辣度轻。适合西式沙拉、日料摆盘与亲子餐盘,按小盒分装。</p>
+            <div class="vc-meta"><span>规格 2.5–3.5cm</span><span>整箱 5kg</span></div>
+          </div>
+        </article>
+        <article class="variety-card" data-type="胡萝卜">
+          <img src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=640&q=70"
+               alt="清洗后的胡萝卜整齐排列,颜色橙红,适合切丝切丁" loading="lazy" width="640" height="400">
+          <div class="vc-body">
+            <h3>橙心胡萝卜</h3>
+            <p>芯细肉厚,甜度稳定,切丝不易断。适合快餐配菜、炖锅底料与鲜榨蔬果汁,可定制切配规格。</p>
+            <div class="vc-meta"><span>规格 180–260g/根</span><span>整箱 20kg</span></div>
+          </div>
+        </article>
+        <article class="variety-card" data-type="白萝卜">
+          <img src="https://images.unsplash.com/photo-1590868309235-ea34bed7bd7f?auto=format&fit=crop&w=640&q=70"
+               alt="鲜切白萝卜丝在净菜车间完成分装,准备冷链发出" loading="lazy" width="640" height="400">
+          <div class="vc-body">
+            <h3>鲜切萝卜丝</h3>
+            <p>产地车间切配,粗度 2mm / 3mm 可选,低温预冷后真空分装,开袋即用,适合团餐与火锅档口。</p>
+            <div class="vc-meta"><span>规格 500g/袋</span><span>整箱 10kg</span></div>
+          </div>
+        </article>
+        <article class="variety-card" data-type="青萝卜">
+          <img src="https://images.unsplash.com/photo-1607305387299-a3d9611cd469?auto=format&fit=crop&w=640&q=70"
+               alt="青萝卜切块用于火锅与炖菜,块型均匀" loading="lazy" width="640" height="400">
+          <div class="vc-body">
+            <h3>火锅萝卜块</h3>
+            <p>滚刀块统一切型,厚薄一致,涮煮 4–6 分钟口感最好。为火锅连锁定制的标准净菜单品。</p>
+            <div class="vc-meta"><span>规格 3cm 滚刀</span><span>整箱 8kg</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前条件下暂无在售规格,可切换其他品种查看,或通过下方咨询通道留下需求。</p>
+    </div>
+  </section>
+
+  <!-- 工艺 -->
+  <section id="process" class="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">净菜工艺</span>
+        <h2 id="process-title">拨罗卜的四道工序,<span>每一步都影响最后一口</span></h2>
+        <p>萝卜好不好吃,七分在田里,三分在处理。91拨罗卜把采收后的四个关键节点固定成标准动作,并留下批次记录,
+          让同一家门店下周拿到的货,和这周保持一致的稳定。</p>
+      </div>
+      <div class="process-grid">
+        <div class="step">
+          <h3>带缨采收</h3>
+          <p>按成熟度分批采收,保留缨叶护住切口,减少水分流失。采收后两小时内进入产地预冷区,不让萝卜“发热”。</p>
+        </div>
+        <div class="step">
+          <h3>拨洗分级</h3>
+          <p>清水拨洗去泥,不使用强摩擦滚筒,避免表皮破损。随后按直径、长度、重量与瑕疵率分为六个等级。</p>
+        </div>
+        <div class="step">
+          <h3>低温切配</h3>
+          <p>净菜车间控温 8℃ 以下,切丝、切块、切丁按订单执行。刀具每日校准,保证同一批次切型误差可控。</p>
+        </div>
+        <div class="step">
+          <h3>冷链交付</h3>
+          <p>真空分装后进入 0–4℃ 冷藏链路,全程温度记录随货可查。到店后建议当日用、当日鲜,风味不打折。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">行业观察</span>
+        <h2 id="news-title">关于萝卜的<span>市场与田间</span></h2>
+        <p>从产区天气到餐饮采购结构,萝卜的价格与品质每年都在变化。91拨罗卜把这些变化整理成可读的观察笔记。</p>
+      </div>
+      <div class="news-wrap">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=70"
+               alt="萝卜种植基地的田间景象,整齐的垄沟延伸向远处" loading="lazy" width="900" height="450">
+          <div class="nm-body">
+            <h3>冬储季提前,净菜萝卜需求结构正在变化</h3>
+            <p>进入十二月,北方冬储与南方火锅档口同时进入用萝卜的高峰。与往年不同的是,整根散装采购的比例继续下降,
+              鲜切萝卜丝、火锅萝卜块的订单明显增加。餐饮门店更愿意为“开袋即用”付一点加工费,把后厨切配的人力和损耗省下来。
+              91拨罗卜在今年冬储季增加了两条鲜切产线,并针对火锅客户推出按锅底用量设计的标准箱规,减少门店二次分装。</p>
+          </div>
+        </article>
+        <ul class="news-list">
+          <li>
+            <time datetime="2026-11-28">2026-11-28</time>
+            <a href="#varieties">霜降之后白萝卜甜度回升,炖煮类客户可提前锁量</a>
+          </li>
+          <li>
+            <time datetime="2026-11-19">2026-11-19</time>
+            <a href="#process">净菜车间低温切配标准更新,切型误差进一步收窄</a>
+          </li>
+          <li>
+            <time datetime="2026-11-06">2026-11-06</time>
+            <a href="#varieties">樱桃萝卜小盒装进入亲子餐场景,复购率稳步上行</a>
+          </li>
+          <li>
+            <time datetime="2026-10-22">2026-10-22</time>
+            <a href="#faq">冷链温度记录随货可查,溯源信息覆盖全批次</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section id="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">合作口碑</span>
+        <h2 id="reviews-title">用过 91拨罗卜 的人,<span>说了些什么</span></h2>
+        <p>来自食堂、餐饮门店与家庭用户的真实反馈。点赞按钮可以为你认同的评价加一票。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <span class="star" aria-label="五星评价">★★★★★</span>
+          <p>“我们食堂每天要用八十多斤白萝卜,以前切配要占两个人。换成拨罗卜的鲜切萝卜块之后,后厨明显松快,
+             块型也统一,炖出来的卖相稳定多了。”</p>
+          <div class="reviewer"><span class="avatar" aria-hidden="true">李</span>
+            <div><strong>李经理</strong><span>园区食堂 · 采购负责人</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" data-like="0" aria-pressed="false">👍 有用 <span class="count">36</span></button>
+          </div>
+        </article>
+        <article class="review">
+          <span class="star" aria-label="五星评价">★★★★★</span>
+          <p>“凉菜档口的青萝卜最怕买到发糠的。拨罗卜按等级分得很细,我们固定拿中号脆口青萝卜,切丝出品一直很稳,
+             客人反馈清脆回甘。”</p>
+          <div class="reviewer"><span class="avatar" aria-hidden="true">周</span>
+            <div><strong>周师傅</strong><span>连锁烤肉 · 凉菜档</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" data-like="1" aria-pressed="false">👍 有用 <span class="count">52</span></button>
+          </div>
+        </article>
+        <article class="review">
+          <span class="star" aria-label="四星评价">★★★★☆</span>
+          <p>“家里做沙拉会买樱桃小萝卜,小盒装很方便,颜色也好看。唯一希望的是小盒能再多两个规格,
+             三口之家一次用不完。”</p>
+          <div class="reviewer"><span class="avatar" aria-hidden="true">吴</span>
+            <div><strong>吴女士</strong><span>家庭用户 · 已复购 9 次</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" data-like="2" aria-pressed="false">👍 有用 <span class="count">18</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">关于 91拨罗卜 的<span>九个疑问</span></h2>
+        <p>点击问题展开答案,内容涵盖品种、配送、净菜保存与合作方式。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91拨罗卜 的名字是什么意思?</button>
+          <div class="faq-a"><p>“拨”取自拨洗与拨开泥土的动作,代表我们坚持在产地完成清洗分级;“罗卜”即萝卜的常见写法。名字朴素,
+            是想说明这是一家把萝卜这一件事反复做好的品牌。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">鲜切萝卜的保鲜期有多久?</button>
+          <div class="faq-a"><p>真空分装的鲜切萝卜在 0–4℃ 冷藏条件下建议 3 日内使用完。开袋后请尽快用完,未用完部分密封冷藏,
+            不建议反复回温。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以按门店需求定制切型吗?</button>
+          <div class="faq-a"><p>可以。丝、片、块、丁、滚刀块均有标准规格,单店周用量达到起订量后可申请定制切型,
+            我们会安排样品确认后再批量生产。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">配送范围和时效怎么算?</button>
+          <div class="faq-a"><p>目前覆盖全国主要城市,产地直发区域可实现 48 小时内到店。具体时效以订单确认页显示为准,
+            冷链运输全程有温度记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">个人家庭可以下单吗?</button>
+          <div class="faq-a"><p>可以。樱桃小萝卜与部分小规格鲜切产品支持家庭装下单,整箱批发更适合餐饮与食堂客户。
+            个人订单同样走冷链,只是起送量有所区别。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断萝卜是否新鲜?</button>
+          <div class="faq-a"><p>看三点:表皮紧实不发皱、切开后切面水分充足、生闻有清甜味而非土腥味。拨罗卜到货箱内均附批次卡,
+            可核对采收日期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">青萝卜和白萝卜怎么选?</button>
+          <div class="faq-a"><p>炖煮、煲汤优先白萝卜,久煮不易散;凉拌、腌渍、配烤肉优先青萝卜,脆度和回甘更明显。
+            火锅场景两者都可以,看锅底风味。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">有品控或售后保障吗?</button>
+          <div class="faq-a"><p>每批次留样备查。若到货出现规格不符或明显瑕疵,可在签收后 12 小时内提交照片反馈,
+            我们会安排补发或折让。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何申请成为合作种植基地?</button>
+          <div class="faq-a"><p>可以通过页面底部的合作咨询入口留下产地信息、品种与年供货量。91拨罗卜的采购团队会安排实地走访,
+            确认土壤、灌溉与采收条件后再谈合作。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 联系 -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">把萝卜的事交给 91拨罗卜</h2>
+          <p>无论你是食堂采购、餐饮连锁还是想试着买一盒樱桃萝卜,留下需求,我们会在一个工作日内回复。
+            也可以先复制页面链接,发给你的采购同事一起看。</p>
+        </div>
+        <div class="cta-tools">
+          <button class="copy-btn" id="copyBtn">🔗 复制本页链接</button>
+          <button class="share-btn" id="shareBtn">📤 分享给采购同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>91拨罗卜</h3>
+        <p>专注萝卜净菜、鲜切与产地直供。拨开泥土,把新鲜送到该去的地方。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#varieties">萝卜品种</a></li>
+          <li><a href="#process">净菜工艺</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务对象</h3>
+        <ul>
+          <li><a href="#reviews">食堂与团餐</a></li>
+          <li><a href="#reviews">餐饮连锁门店</a></li>
+          <li><a href="#varieties">家庭用户</a></li>
+          <li><a href="#contact">种植基地合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系 91拨罗卜</h3>
+        <ul>
+          <li>采购咨询:工作日 9:00–18:00</li>
+          <li>邮箱:hello@91boluobo.example.com</li>
+          <li>冷链仓:华东 / 华中 / 西南</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 91拨罗卜 · 萝卜净菜与鲜切配送品牌 · 页面内容为品牌展示用途</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 品种标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.variety-card');
+  var empty = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-type') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      empty.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        countEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML = '👍 已赞 <span class="count">' + (n + 1) + '</span>';
+        showToast('感谢你的认可,已记录这一票');
+      }else{
+        countEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.innerHTML = '👍 有用 <span class="count">' + (n - 1) + '</span>';
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.classList.add('done');
+      copyBtn.textContent = '✅ 已复制链接';
+      showToast('链接已复制,可以粘贴给同事了');
+      setTimeout(function(){
+        copyBtn.classList.remove('done');
+        copyBtn.textContent = '🔗 复制本页链接';
+      }, 2400);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    }else{
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, text: '91拨罗卜 · 萝卜净菜与鲜切配送', url: url })
+        .then(function(){ showToast('已唤起系统分享'); })
+        .catch(function(){ showToast('分享已取消'); });
+    }else{
+      shareBtn.classList.add('done');
+      shareBtn.textContent = '📤 请使用浏览器分享或复制链接';
+      showToast('当前浏览器不支持一键分享,可先复制链接');
+      setTimeout(function(){
+        shareBtn.classList.remove('done');
+        shareBtn.textContent = '📤 分享给采购同事';
+      }, 2600);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
